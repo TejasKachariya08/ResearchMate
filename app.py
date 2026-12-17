@@ -73,7 +73,7 @@ def handle_reset_all() -> None:
 
 
 initialize_session_state()
-settings = get_settings()
+settings = get_settings(reload=True)
 
 # -----------------------------------------------------------------------------
 # Deep Obsidian Black Editorial Theme (Authentic, Non-AI Aesthetic)
