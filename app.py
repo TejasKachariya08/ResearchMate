@@ -271,13 +271,20 @@ st.markdown(
         height: 0 !important;
         min-height: 0 !important;
         padding: 0 !important;
-        z-index: 1000000 !important;
+        z-index: 99998 !important;
     }
 
-    
+    header[data-testid="stHeader"] * {
+        pointer-events: none !important;
+    }
+
     header[data-testid="stHeader"] [data-testid="stToolbar"] {
+        margin-top: 3rem;
+    }
+
+    header[data-testid="stHeader"] [data-testid="stToolbar"] button,
+    header[data-testid="stHeader"] [data-testid="stToolbar"] a {
         pointer-events: auto !important;
-        margin-top : 3rem;
     }
 
    
