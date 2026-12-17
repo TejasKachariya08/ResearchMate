@@ -263,6 +263,9 @@ st.markdown(
     .st-emotion-cache-hzygls{
         background-color: #090a0f;
     }
+    .st-emotion-cache-1lh3f0e {
+        background-color: rgb(9 10 15);
+    }
 
     /* Streamlit Default Header Adjustment */
     header[data-testid="stHeader"] {
